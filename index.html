@@ -162,7 +162,7 @@ $("#paste").addEventListener("click",async()=>{
   catch(e){ $("#q").focus(); res.innerHTML='<div class="loading">Mantenga presionado el recuadro y elija «Pegar».</div>'; }
 });
 const p=new URLSearchParams(location.search).get("n");
-if(p){ $("#q").value=p; validar(p); }
+if(p){ validar(p); }
 </script>
 </body>
 </html>
